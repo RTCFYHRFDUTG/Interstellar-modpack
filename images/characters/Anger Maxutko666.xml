@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Anger Maxutko666.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="idle0000" x="0" y="646" width="553" height="658" frameX="-52" frameY="-18" frameWidth="702" frameHeight="807"/>
+	<SubTexture name="down0000" x="0" y="1304" width="496" height="552" frameX="-111" frameY="-128" frameWidth="702" frameHeight="807"/>
+	<SubTexture name="down0001" x="1664" y="0" width="524" height="575" frameX="-111" frameY="-116" frameWidth="702" frameHeight="807"/>
+	<SubTexture name="up0000" x="1664" y="575" width="490" height="605" frameX="-52" frameY="-71" frameWidth="702" frameHeight="807"/>
+	<SubTexture name="up0001" x="1123" y="657" width="523" height="595" frameX="-52" frameY="-81" frameWidth="702" frameHeight="807"/>
+	<SubTexture name="right0000" x="0" y="0" width="570" height="646" frameX="-55" frameY="-21" frameWidth="702" frameHeight="807"/>
+	<SubTexture name="right0001" x="570" y="0" width="553" height="649" frameX="-52" frameY="-18" frameWidth="702" frameHeight="807"/>
+	<SubTexture name="left0000" x="1123" y="0" width="541" height="657" frameX="-48" frameY="-12" frameWidth="702" frameHeight="807"/>
+	<SubTexture name="left0001" x="570" y="649" width="553" height="648" frameX="-67" frameY="-19" frameWidth="702" frameHeight="807"/>
+</TextureAtlas>
